@@ -1,0 +1,13 @@
+{
+  "name": "taho-webhook",
+  "version": "1.0.0",
+  "description": "Webhook handler for Taho Dodo Payments",
+  "main": "webhook.js",
+  "scripts": {
+    "start": "node webhook.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.43.4",
+    "express": "^4.19.2"
+  }
+}
